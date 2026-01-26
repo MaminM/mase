@@ -138,6 +138,9 @@ mg = MaseGraph(model)
 for node in mg.fx_graph.nodes:
     # Now you have 'node'
     print(node.meta["mase"]) 
+    # specifically printing the lists
+    print(node.meta["mase"]["common"]["results"])
+    print(node.meta["mase"]["common"]["args"])    
 ```
 This will print all the relevant metadata for that node.
 
