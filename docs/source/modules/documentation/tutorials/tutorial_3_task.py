@@ -82,7 +82,4 @@ for width in widths:
     
     # Save eval results
     eval_dict[width] = eval_results['eval_accuracy']
-    """Loop ends"""
-    
-    
-json.dump(eval_dict, open("eval_dict.json", "w"))
+    json.dump(eval_dict, open("task_3_eval_dict.json", "w"))
